@@ -1,0 +1,117 @@
+/* General Reset */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.exercise-header {
+    background-color: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.exercise-header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.exercise-header p {
+    font-size: 1.2rem;
+    margin: 10px 0 0;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #0077b6;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.back-button:hover {
+    background: #005f99;
+}
+
+/* Exercise Categories */
+.exercise-categories {
+    margin: 20px auto;
+    max-width: 600px; /* Reduce the max width for smaller categories */
+    text-align: center;
+    display: grid; /* Grid display ensures one card per row */
+    grid-template-columns: 1fr; /* Ensures only one category per row */
+    gap: 20px; /* Space between category cards */
+}
+
+.exercise-categories h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.category-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 10px auto;
+    overflow: hidden;
+    text-align: center;
+    width: 80%; /* Make category cards smaller */
+    max-width: 250px; /* Limit the max size */
+}
+
+.category-card img {
+    width: 100%;
+    height: 140px; /* Reduce height for a smaller footprint */
+    object-fit: cover;
+}
+
+.category-card h3 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+    color: #0077b6;
+}
+
+/* Workout Videos */
+.workout-videos {
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.workout-videos h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.video-container iframe {
+    width: 300px; /* Reduce size of videos */
+    height: 180px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}

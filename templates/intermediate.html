@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate Yoga - Mental Health Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='intermediate.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Intermediate Yoga Poses</h1>
+        <a href="yoga" class="back-button">← Back to Yoga levels</a>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>Explore Intermediate Level</h2>
+            <p>Discover more challenging yoga poses to enhance strength, flexibility, and focus.</p>
+        </section>
+        
+        <section class="poses">
+            <!-- Yoga Pose 1 -->
+            <div class="pose-card">
+                <img src="/static/warior_pose.jpg" alt="Warrior Pose" class="pose-image" onclick="openModal('warior_pose.jpg')">
+                <div class="pose-content">
+                    <h3>Warrior Pose (Virabhadrasana)</h3>
+                    <p>This pose strengthens the legs and arms, improving stability and balance.</p>
+                    <ul class="benefits">
+                        <li>Strengthens lower body.</li>
+                        <li>Enhances focus and stamina.</li>
+                        <li>Improves posture and flexibility.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Yoga Pose 2 -->
+            <div class="pose-card">
+                <img src="/static/tree_pose.jpg" alt="Tree Pose" class="pose-image" onclick="openModal('tree_pose.jpg')">
+                <div class="pose-content">
+                    <h3>Tree Pose (Vrikshasana)</h3>
+                    <p>Improves balance and concentration by engaging the core and legs.</p>
+                    <ul class="benefits">
+                        <li>Strengthens legs and core.</li>
+                        <li>Enhances mental focus.</li>
+                        <li>Improves posture and stability.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Yoga Pose 3 -->
+            <div class="pose-card">
+                <img src="/static/cobra_pose.jpg" alt="Cobra Pose" class="pose-image" onclick="openModal('cobra_pose.jpg')">
+                <div class="pose-content">
+                    <h3>Cobra Pose (Bhujangasana)</h3>
+                    <p>Helps to open the chest and strengthen the lower back while stretching the spine.</p>
+                    <ul class="benefits">
+                        <li>Stretches the chest and spine.</li>
+                        <li>Strengthens the lower back.</li>
+                        <li>Improves posture and flexibility.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Yoga Pose 4 -->
+            <div class="pose-card">
+                <img src="/static/bridge_pose.jpg" alt="Bridge Pose" class="pose-image" onclick="openModal('bridge_pose.jpg')">
+                <div class="pose-content">
+                    <h3>Bridge Pose (Setu Bandhasana)</h3>
+                    <p>Strengthens the back, glutes, and legs, while also stretching the chest and spine.</p>
+                    <ul class="benefits">
+                        <li>Strengthens the back and core.</li>
+                        <li>Opens up the chest and shoulders.</li>
+                        <li>Improves flexibility and posture.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Yoga Pose 5 -->
+            <div class="pose-card">
+                <img src="/static/plank_pose.jpg" alt="Plank Pose" class="pose-image" onclick="openModal('plank_pose.jpg')">
+                <div class="pose-content">
+                    <h3>Plank Pose (Phalakasana)</h3>
+                    <p>A great core strengthening pose that also tones the arms and shoulders.</p>
+                    <ul class="benefits">
+                        <li>Strengthens the core, arms, and legs.</li>
+                        <li>Improves posture and balance.</li>
+                        <li>Enhances overall body stability.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Yoga Pose 6 -->
+            <div class="pose-card">
+                <img src="/static/chair_pose.jpg" alt="Chair Pose" class="pose-image" onclick="openModal('chair_pose.jpg')">
+                <div class="pose-content">
+                    <h3>Chair Pose (Utkatasana)</h3>
+                    <p>This dynamic pose strengthens the thighs, hips, and lower back while challenging balance.</p>
+                    <ul class="benefits">
+                        <li>Strengthens legs and core.</li>
+                        <li>Improves stamina and balance.</li>
+                        <li>Opens up the chest and shoulders.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for the lightbox -->
+    <div id="imageModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <footer>
+        <p>© 2024 Mental Health Support. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Function to open the modal
+        function openModal(imageSrc) {
+            document.getElementById("modalImage").src = imageSrc;
+            document.getElementById("imageModal").style.display = "block";
+        }
+
+        // Function to close the modal
+        function closeModal() {
+            document.getElementById("imageModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise - Mental Health Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styleE.css') }}">
+</head>
+<body>
+    <header class="exercise-header">
+        <h1>Exercise for a Healthier You</h1>
+        <p>Choose your focus and explore workout routines tailored to your needs.</p>
+        <a href="{{ url_for('dashboard') }}" class="back-button">← Back to Home</a>
+    </header>
+
+    <div id="categories" class="exercise-categories">
+        <h2>Choose Your Focus</h2>
+        <div class="category-card">
+            <a href="#" onclick="showVideos('cardio')">
+                <img src="/static/cardio.jpg" alt="Cardio">
+                <h3>Cardio</h3>
+            </a>
+        </div>
+        <div class="category-card">
+            <a href="#" onclick="showVideos('strength')">
+                <img src="/static/strength.jpg" alt="Strength Training">
+                <h3>Strength Training</h3>
+            </a>
+        </div>
+        <div class="category-card">
+            <a href="#" onclick="showVideos('flexibility')">
+                <img src="/static/flexibility.jpg" alt="Flexibility">
+                <h3>Flexibility</h3>
+            </a>
+        </div>
+    </div>
+
+    <div id="videos" class="workout-videos" style="display: none;">
+        <a href="#" class="back-button" onclick="goBack()">← Back to Categories</a>
+        <h2>Related Videos</h2>
+        <div class="video-container" id="video-container"></div>
+    </div>
+
+    <footer>
+        <p>© 2024 Mental Health Support. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function showVideos(category) {
+            const videos = {
+                cardio: [
+                    "https://www.youtube.com/embed/lc1Ag9m7XQo", // 30-Minute Cardio Dance Workout
+                    "https://www.youtube.com/embed/ml6cT4AZdqI", // 15-Minute HIIT Cardio
+                    "https://www.youtube.com/embed/jxQf5DOvCr4"  // Fat-Burning Cardio Workout
+                ],
+                strength: [
+                    "https://www.youtube.com/embed/U0bhE67HuDY", // 20-Minute Full-Body Strength
+                    "https://www.youtube.com/embed/nGojEyYBmwc", // Beginner Dumbbell Workout
+                    "https://www.youtube.com/embed/UBMk30rjy0o"  // 10-Minute Bodyweight Strength Training
+                ],
+                flexibility: [
+                    "https://www.youtube.com/embed/L_xrDAtykMI", // 15-Minute Daily Stretch
+                    "https://www.youtube.com/embed/-SYL-uFP_24", // Yoga for Flexibility
+                    "https://www.youtube.com/embed/4BOTvaRaDjI"  // Full-Body Stretch Routine
+                ]
+            };
+
+            const videoContainer = document.getElementById("video-container");
+            videoContainer.innerHTML = ""; // Clear previous videos
+
+            videos[category].forEach(video => {
+                const iframe = document.createElement("iframe");
+                iframe.src = video;
+                iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen";
+                iframe.allowfullscreen = true;
+                videoContainer.appendChild(iframe);
+            });
+
+            document.getElementById("categories").style.display = "none";
+            document.getElementById("videos").style.display = "block";
+        }
+
+        function goBack() {
+            document.getElementById("categories").style.display = "block";
+            document.getElementById("videos").style.display = "none";
+        }
+    </script>
+</body>
+</html>

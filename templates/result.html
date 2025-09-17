@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styleResults.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Your Mental Health Test Results</h1>
+        <p>Total Score: {{ result.total_score }}</p>
+
+        <h2>Recommended Actions:</h2>
+        <ul>
+            {% if result.recommendations.yoga %}
+                <li>Consider practicing yoga.</li>
+            {% endif %}
+            {% if result.recommendations.meditation %}
+                <li>Try meditation for relaxation.</li>
+            {% endif %}
+            {% if result.recommendations.diet %}
+                <li>Focus on maintaining a balanced diet.</li>
+            {% endif %}
+            {% if result.recommendations.exercise %}
+                <li>Engage in regular physical exercise.</li>
+            {% endif %}
+        </ul>
+
+        <a href="/dashboard">Back to Dashboard</a>
+    </div>
+</body>
+</html>

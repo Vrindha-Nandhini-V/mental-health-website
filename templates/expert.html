@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert Yoga Poses - Mental Health Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='expert.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Expert Yoga Poses</h1>
+        <a href="yoga" class="back-button">← Back to yoga levels</a>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>Advanced Yoga Poses</h2>
+            <p>Explore expert-level yoga poses to challenge your strength and flexibility.</p>
+        </section>
+        <section class="poses">
+            <!-- Pose 1 -->
+            <div class="pose-card">
+                <img src="/static/crow-pose.jpg" alt="Crow Pose (Bakasana)" class="pose-image" onclick="openModal(this)">
+                <div class="pose-content">
+                    <h3>Crow Pose (Bakasana)</h3>
+                    <ul class="benefits">
+                        <li>Enhances arm strength</li>
+                        <li>Improves balance and concentration</li>
+                        <li>Strengthens wrists, forearms, and core</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Pose 2 -->
+            <div class="pose-card">
+                <img src="/static/wheel-pose.jpg" alt="Wheel Pose (Urdhva Dhanurasana)" class="pose-image" onclick="openModal(this)">
+                <div class="pose-content">
+                    <h3>Wheel Pose (Urdhva Dhanurasana)</h3>
+                    <ul class="benefits">
+                        <li>Opens up the chest, hips, and shoulders</li>
+                        <li>Strengthens the arms, legs, and back</li>
+                        <li>Stimulates the nervous system and improves flexibility</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Pose 3 -->
+            <div class="pose-card">
+                <img src="/static/handstand.jpg" alt="Handstand (Adho Mukha Vrksasana)" class="pose-image" onclick="openModal(this)">
+                <div class="pose-content">
+                    <h3>Handstand (Adho Mukha Vrksasana)</h3>
+                    <ul class="benefits">
+                        <li>Builds upper body strength</li>
+                        <li>Improves core stability</li>
+                        <li>Boosts focus and mental clarity</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Pose 4 -->
+            <div class="pose-card">
+                <img src="/static/king-pigeon.jpg" alt="King Pigeon Pose (Eka Pada Rajakapotasana)" class="pose-image" onclick="openModal(this)">
+                <div class="pose-content">
+                    <h3>King Pigeon Pose (Eka Pada Rajakapotasana)</h3>
+                    <ul class="benefits">
+                        <li>Deep stretch for the hips and thighs</li>
+                        <li>Opens the chest and improves posture</li>
+                        <li>Stimulates the digestive system</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Pose 5 - Scorpion Pose -->
+            <div class="pose-card">
+                <img src="/static/scorpion-pose.jpg" alt="Scorpion Pose (Vrschikasana)" class="pose-image" onclick="openModal(this)">
+                <div class="pose-content">
+                    <h3>Scorpion Pose (Vrschikasana)</h3>
+                    <ul class="benefits">
+                        <li>Increases flexibility in the spine and shoulders</li>
+                        <li>Builds strength in the core and arms</li>
+                        <li>Improves focus and balance</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Pose 6 - Firefly Pose -->
+            <div class="pose-card">
+                <img src="/static/firefly_pose.jpg" alt="Firefly Pose (Tittibhasana)" class="pose-image" onclick="openModal(this)">
+                <div class="pose-content">
+                    <h3>Firefly Pose (Tittibhasana)</h3>
+                    <ul class="benefits">
+                        <li>Strengthens the core and arms</li>
+                        <li>Increases flexibility in the hamstrings</li>
+                        <li>Improves balance and concentration</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2024 Mental Health Support. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Modal for images -->
+    <div id="imageModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script>
+        // Modal functionality
+        function openModal(element) {
+            var modal = document.getElementById('imageModal');
+            var modalImg = document.getElementById('modalImage');
+            var body = document.body;
+            modal.style.display = "flex"; // Use flex to center the modal content
+            modalImg.src = element.src;
+
+            // Dim background and lock scroll
+            body.classList.add('modal-open');
+        }
+
+        function closeModal() {
+            var modal = document.getElementById('imageModal');
+            var body = document.body;
+            modal.style.display = "none"; // Hide the modal
+            body.classList.remove('modal-open'); // Unlock body scroll
+        }
+    </script>
+</body>
+</html>
+

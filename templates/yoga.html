@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Levels - Mental Health Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='yoga.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Yoga for All Levels</h1>
+        <a href="dashboard" class="back-button">← Back to Home</a>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>Explore Your Yoga Level</h2>
+            <p>Select your level below to discover yoga practices designed for you.</p>
+        </section>
+        <section class="levels">
+            <!-- Beginner Level -->
+            <div class="level-card">
+                <img src="{{ url_for('static', filename='beginner.jpg') }}" alt="A person performing a simple yoga pose for beginners" class="level-image">
+                <h3>Beginner</h3>
+                <p>Simple poses to kickstart your yoga journey with ease and comfort.</p>
+                <a href="/beginner" download class="action-button">Explore Beginner Level</a>
+            </div>
+            <!-- Intermediate Level -->
+            <div class="level-card">
+                <img src="{{ url_for('static', filename='intermediate.jpg') }}" alt="A person performing intermediate yoga poses" class="level-image">
+                <h3>Intermediate</h3>
+                <p>Take your practice to the next level with more challenging movements.</p>
+                <a href="/intermediate" class="action-button">Explore Intermediate Level</a>
+            </div>
+            <!-- Expert Level -->
+            <div class="level-card">
+                <img src="{{ url_for('static', filename='expert.jpg') }}" alt="A person mastering an advanced yoga pose" class="level-image">
+                <h3>Expert</h3>
+                <p>Master advanced poses for enhanced strength and flexibility.</p>
+                <a href="/expert" class="action-button">Explore Expert Level</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2024 Mental Health Support. All Rights Reserved.</p>
+    </footer>
+    <script>
+        // Optional JavaScript for smooth transitions
+        document.querySelectorAll('.action-button').forEach(button => {
+            button.addEventListener('click', event => {
+                event.preventDefault(); // Prevent immediate navigation
+                const targetUrl = event.target.href;
+
+                // Add a transition effect
+                document.body.style.opacity = 0;
+                setTimeout(() => {
+                    window.location.href = targetUrl;
+                }, 300); // Adjust delay for transition effect
+            });
+        });
+    </script>
+</body>
+</html>

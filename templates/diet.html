@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balanced Diet</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='diet.css') }}">
+</head>
+<body>
+    <header class="header">
+        <h1>Balanced Diet: Eat Right for a Healthy Life</h1>
+        <p>Explore the essential food groups that contribute to a balanced diet.</p>
+        <a href="{{ url_for('dashboard') }}" class="back-button">← Back to Home</a>
+    </header>
+
+    <section class="content">
+        <h2>Food Groups for a Balanced Diet</h2>
+        <p>Click on the cards below to learn more about each food group and its importance in a balanced diet.</p>
+
+        <section class="food-section">
+            <h2>Key Food Groups</h2>
+            <div class="food-cards">
+                <!-- Grains -->
+                <div class="card" onclick="openModal('grains-modal')">
+                    <img src="{{ url_for('static', filename='grain.jpg') }}" alt="Grains">
+                    <div class="card-info">
+                        <h3>Grains</h3>
+                        <p>Grains are a great source of carbohydrates, providing energy to fuel your body.</p>
+                    </div>
+                </div>
+        
+                <!-- Vegetables -->
+                <div class="card" onclick="openModal('vegetables-modal')">
+                    <img src="{{ url_for('static', filename='vegetables.jpg') }}" alt="Vegetables">
+                    <div class="card-info">
+                        <h3>Vegetables</h3>
+                        <p>Vegetables are rich in vitamins, minerals, and fiber, which are essential for overall health.</p>
+                    </div>
+                </div>
+        
+                <!-- Proteins -->
+                <div class="card" onclick="openModal('proteins-modal')">
+                    <img src="{{ url_for('static', filename='proteins.jpg') }}" alt="Proteins">
+                    <div class="card-info">
+                        <h3>Proteins</h3>
+                        <p>Proteins help in muscle growth and repair. Include lean meats, legumes, and tofu in your diet.</p>
+                    </div>
+                </div>
+        
+                <!-- Fruits -->
+                <div class="card" onclick="openModal('fruits-modal')">
+                    <img src="{{ url_for('static', filename='fruits.jpg') }}" alt="Fruits">
+                    <div class="card-info">
+                        <h3>Fruits</h3>
+                        <p>Fruits provide antioxidants and essential vitamins to boost your immune system.</p>
+                    </div>
+                </div>
+        
+                <!-- Dairy -->
+                <div class="card" onclick="openModal('dairy-modal')">
+                    <img src="{{ url_for('static', filename='dairy.jpg') }}" alt="Dairy">
+                    <div class="card-info">
+                        <h3>Dairy</h3>
+                        <p>Dairy products like milk and yogurt provide calcium for strong bones and teeth.</p>
+                    </div>
+                </div>
+            </div>
+        
+            <!-- Modals -->
+            <!-- Grains Modal -->
+            <div id="grains-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('grains-modal')">&times;</span>
+                    <h3>Grains</h3>
+                    <ul>
+                        <li>Oats: Great for heart health.</li>
+                        <li>Quinoa: Rich in protein and fiber.</li>
+                        <li>Brown Rice: A healthier alternative to white rice.</li>
+                        <li>Whole Wheat Bread: High in fiber and nutrients.</li>
+                        <li>Barley: Lowers cholesterol levels.</li>
+                        <li>Millet: Gluten-free and nutrient-rich.</li>
+                        <li>Corn: Provides essential antioxidants.</li>
+                        <li>Rye: Beneficial for digestion.</li>
+                        <li>Bulgur: Quick-cooking and fiber-rich.</li>
+                        <li>Farro: A versatile ancient grain.</li>
+                    </ul>
+                </div>
+            </div>
+        
+            <!-- Vegetables Modal -->
+            <div id="vegetables-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('vegetables-modal')">&times;</span>
+                    <h3>Vegetables</h3>
+                    <ul>
+                        <li>Spinach: High in iron and vitamins.</li>
+                        <li>Carrots: Great for eye health.</li>
+                        <li>Broccoli: Rich in calcium and fiber.</li>
+                        <li>Bell Peppers: Loaded with vitamin C.</li>
+                        <li>Cauliflower: Supports brain health.</li>
+                        <li>Sweet Potatoes: Packed with beta-carotene.</li>
+                        <li>Brussels Sprouts: Rich in antioxidants.</li>
+                        <li>Zucchini: Low-calorie and hydrating.</li>
+                        <li>Mushrooms: High in selenium and potassium.</li>
+                        <li>Tomatoes: Good source of lycopene.</li>
+                    </ul>
+                </div>
+            </div>
+        
+            <!-- Proteins Modal -->
+            <div id="proteins-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('proteins-modal')">&times;</span>
+                    <h3>Proteins</h3>
+                    <ul>
+                        <li>Chicken Breast: Lean and high in protein.</li>
+                        <li>Eggs: Contain all essential amino acids.</li>
+                        <li>Tofu: A versatile plant-based protein.</li>
+                        <li>Salmon: Rich in omega-3 fatty acids.</li>
+                        <li>Beans: High in protein and fiber.</li>
+                        <li>Lentils: Affordable and nutritious.</li>
+                        <li>Turkey: A lean meat option.</li>
+                        <li>Greek Yogurt: High in protein and probiotics.</li>
+                        <li>Almonds: Provide healthy fats and protein.</li>
+                        <li>Shrimp: Low in calories and high in protein.</li>
+                    </ul>
+                </div>
+            </div>
+        
+            <!-- Fruits Modal -->
+            <div id="fruits-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('fruits-modal')">&times;</span>
+                    <h3>Fruits</h3>
+                    <ul>
+                        <li>Bananas: Great source of potassium.</li>
+                        <li>Apples: High in fiber and vitamins.</li>
+                        <li>Oranges: Boosts immunity with vitamin C.</li>
+                        <li>Blueberries: Packed with antioxidants.</li>
+                        <li>Grapes: Good for heart health.</li>
+                        <li>Pineapple: Rich in bromelain.</li>
+                        <li>Avocado: High in healthy fats.</li>
+                        <li>Mango: Loaded with vitamin A.</li>
+                        <li>Strawberries: Low in calories and high in nutrients.</li>
+                        <li>Cherries: Reduce inflammation.</li>
+                    </ul>
+                </div>
+            </div>
+        
+            <!-- Dairy Modal -->
+            <div id="dairy-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('dairy-modal')">&times;</span>
+                    <h3>Dairy</h3>
+                    <ul>
+                        <li>Milk: High in calcium and vitamin D.</li>
+                        <li>Cheese: Provides essential fats and protein.</li>
+                        <li>Yogurt: Good for gut health.</li>
+                        <li>Butter: A source of healthy fats in moderation.</li>
+                        <li>Cottage Cheese: Low-fat protein option.</li>
+                        <li>Ice Cream: A sweet treat with calcium.</li>
+                        <li>Ghee: Rich in fat-soluble vitamins.</li>
+                        <li>Whey: High-quality protein supplement.</li>
+                        <li>Paneer: Common in Indian cuisine, rich in protein.</li>
+                        <li>Kefir: Probiotic-rich fermented dairy.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+
+    <section class="recipe-section">
+        <h2>Handpicked Healthy Recipes</h2>
+        <div class="recipe-cards">
+            <div class="recipe-card">
+                <img src="{{ url_for('static', filename='salad.jpg') }}" alt="Fresh Veggie Salad">
+                <div class="card-content">
+                    <h3>Fresh Veggie Salad</h3>
+                    <p>Simple, colorful, and nutrient-rich.</p>
+                    <button onclick="openModal('salad-modal')">View Recipe</button>
+                </div>
+            </div>
+            <div class="recipe-card">
+                <img src="{{ url_for('static', filename='smoothie.jpg') }}" alt="Berry Smoothie">
+                <div class="card-content">
+                    <h3>Berry Smoothie</h3>
+                    <p>A blend of antioxidants and taste.</p>
+                    <button onclick="openModal('smoothie-modal')">View Recipe</button>
+                </div>
+            </div>
+            <div class="recipe-card">
+                <img src="{{ url_for('static', filename='bowl.jpg') }}" alt="Whole Grain Bowl">
+                <div class="card-content">
+                    <h3>Whole Grain Bowl</h3>
+                    <p>Energy-packed with wholesome grains.</p>
+                    <button onclick="openModal('grain-modal')">View Recipe</button>
+                </div>
+            </div>
+        </div>
+    
+        <!-- Modal Templates -->
+        <div id="salad-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('salad-modal')">&times;</span>
+                <h3>Fresh Veggie Salad</h3>
+                <img src="{{ url_for('static', filename='salad.jpg') }}" alt="Fresh Veggie Salad">
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>1 cup mixed greens</li>
+                    <li>1/2 cup cherry tomatoes</li>
+                    <li>1/4 cup cucumber slices</li>
+                    <li>1 tbsp olive oil</li>
+                    <li>1 tsp balsamic vinegar</li>
+                    <li>Pinch of salt and pepper</li>
+                </ul>
+                <h4>Instructions</h4>
+                <ol>
+                    <li>Wash and prepare all vegetables.</li>
+                    <li>Combine greens, cherry tomatoes, and cucumber slices in a bowl.</li>
+                    <li>Drizzle olive oil and balsamic vinegar, and toss lightly.</li>
+                    <li>Season with salt and pepper, and serve immediately.</li>
+                </ol>
+            </div>
+        </div>
+    
+        <div id="smoothie-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('smoothie-modal')">&times;</span>
+                <h3>Berry Smoothie</h3>
+                <img src="{{ url_for('static', filename='smoothie.jpg') }}" alt="Berry Smoothie">
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>1 cup mixed berries (strawberries, blueberries, raspberries)</li>
+                    <li>1 banana</li>
+                    <li>1/2 cup plain yogurt</li>
+                    <li>1/2 cup almond milk</li>
+                    <li>1 tsp honey (optional)</li>
+                    <li>Ice cubes (optional)</li>
+                </ul>
+                <h4>Instructions</h4>
+                <ol>
+                    <li>Place all ingredients into a blender.</li>
+                    <li>Blend until smooth and creamy.</li>
+                    <li>Taste and add honey if needed for sweetness.</li>
+                    <li>Serve chilled in a glass, and enjoy!</li>
+                </ol>
+            </div>
+        </div>
+    
+        <div id="grain-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('grain-modal')">&times;</span>
+                <h3>Whole Grain Bowl</h3>
+                <img src="{{ url_for('static', filename='bowl.jpg') }}" alt="Whole Grain Bowl">
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>1 cup cooked quinoa or brown rice</li>
+                    <li>1/2 cup steamed broccoli</li>
+                    <li>1/4 cup roasted chickpeas</li>
+                    <li>1/4 cup diced bell peppers</li>
+                    <li>1 tbsp tahini or hummus</li>
+                    <li>1 tsp lemon juice</li>
+                </ul>
+                <h4>Instructions</h4>
+                <ol>
+                    <li>Cook quinoa or brown rice as per package instructions.</li>
+                    <li>Prepare toppings: steam broccoli, roast chickpeas, and dice bell peppers.</li>
+                    <li>Arrange quinoa or rice in a bowl and top with prepared ingredients.</li>
+                    <li>Drizzle tahini or hummus and lemon juice over the top.</li>
+                    <li>Mix gently before eating, or enjoy as layered.</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+    
+    
+    
+
+    <footer>
+        <p>&copy; 2024 Balanced Diet. All Rights Reserved.</p>
+    </footer>
+    <script src="{{ url_for('static', filename='diet.js') }}"></script>
+    <script src="diet1.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journaling - Mental Health Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='journal.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Journaling for Self-Reflection</h1>
+        <a href="{{ url_for('dashboard') }}" class="back-button">← Back to Home</a>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>Start Your Journaling Journey</h2>
+            <p>Reflect on your thoughts, track your mood, and explore yourself through journaling.</p>
+        </section>
+        
+        <section class="journal-section">
+            <div class="journal-container">
+                <form id="journal-form">
+                    <div class="prompt">
+                        <h3>Today's Prompt:</h3>
+                        <p>What is one thing you are grateful for today?</p>
+                    </div>
+                    <textarea id="journal-entry" placeholder="Start writing your journal entry here..." required></textarea>
+                    <div class="mood-tracker">
+                        <label for="mood">How are you feeling today?</label>
+                        <select id="mood">
+                            <option value="happy">😊 Happy</option>
+                            <option value="neutral">😐 Neutral</option>
+                            <option value="sad">😔 Sad</option>
+                            <option value="anxious">😟 Anxious</option>
+                            <option value="angry">😠 Angry</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="action-button">Save Entry</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="journal-history">
+            <h3>Your Past Entries</h3>
+            <div id="entries">
+                <p id="no-entries-message">No entries yet. Start journaling to see your reflections here!</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2024 Mental Health Support. All Rights Reserved.</p>
+    </footer>
+    <script src="{{ url_for('static', filename='journal.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Styling */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.back-button {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 10px;
+    background-color: #444;
+    border-radius: 5px;
+}
+
+.back-button:hover {
+    background-color: #555;
+}
+
+/* Main Section Styling */
+main {
+    padding: 20px;
+    flex: 1;
+}
+
+/* Intro Section Styling */
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* Poses Section Styling */
+.poses {
+    display: flex;
+    flex-direction: column; /* Stacking images vertically */
+    align-items: center;
+    gap: 30px; /* Increase space between each pose card */
+}
+
+.pose-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* More prominent shadow */
+    width: 85%; /* Slightly larger width */
+    max-width: 550px; /* Limit maximum width */
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.pose-card:hover {
+    transform: scale(1.05);
+}
+
+.pose-image {
+    width: 100%;
+    height: 250px; /* Fixed height for uniformity */
+    object-fit: cover;
+    cursor: pointer;
+    border-bottom: 2px solid #ddd;
+}
+
+.pose-content {
+    padding: 20px;
+}
+
+.pose-content h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.benefits {
+    list-style: none;
+    padding: 0;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.benefits li {
+    margin: 8px 0;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Dimmed background */
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.modal-content {
+    max-width: 95%; /* Make it even larger */
+    max-height: 95%; /* Make the image larger vertically */
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px; /* Rounded corners for a stylish effect */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Light shadow around the image */
+    transition: transform 0.3s ease-in-out;
+    transform: scale(1.2); /* Bigger zoom effect */
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 3rem; /* Larger close icon */
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark background for close button */
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.close:hover {
+    background-color: rgba(0, 0, 0, 0.8); /* Darker on hover */
+}
+
+/* Apply transitions for smooth fade effect */
+.modal.fade-in {
+    opacity: 1;
+}
+
+.modal.fade-out {
+    opacity: 0;
+}
+
+/* When the modal is open, set the body's overflow to hidden to prevent scrolling */
+body.modal-open {
+    overflow: hidden;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-size: 1rem;
+    position: relative;
+    width: 100%;
+    margin-top: auto; /* Ensures the footer stays at the bottom */
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .poses {
+        padding: 10px;
+    }
+
+    .pose-card {
+        width: 90%;
+    }
+
+    .pose-image {
+        height: 200px; /* Slightly smaller images on smaller screens */
+    }
+
+    .pose-content h3 {
+        font-size: 1.6rem;
+    }
+}

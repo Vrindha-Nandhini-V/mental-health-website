@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Health Test</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styleT.css') }}">
+</head>
+</head>
+<body>
+    <h1>Take the Mental Health Test</h1>
+    <form method="POST" action="/test">
+        
+        <label>How often do you feel stressed or anxious?</label><br>
+        <input type="radio" name="q1" value="1"> Rarely
+        <input type="radio" name="q1" value="2"> Sometimes
+        <input type="radio" name="q1" value="3"> Often
+        <input type="radio" name="q1" value="4"> Always<br><br>
+
+        <label>How would you rate your overall mood this week?</label><br>
+        <input type="radio" name="q2" value="1"> Very positive
+        <input type="radio" name="q2" value="2"> Neutral
+        <input type="radio" name="q2" value="3"> Low
+        <input type="radio" name="q2" value="4"> Very low<br><br>
+
+        <label>How often do you engage in physical activity?</label><br>
+        <input type="radio" name="q3" value="1"> Daily
+        <input type="radio" name="q3" value="2"> A few times a week
+        <input type="radio" name="q3" value="3"> Rarely
+        <input type="radio" name="q3" value="4"> Never<br><br>
+
+        <label>How would you describe your sleep quality?</label><br>
+        <input type="radio" name="q4" value="1"> Excellent
+        <input type="radio" name="q4" value="2"> Average
+        <input type="radio" name="q4" value="3"> Poor
+        <input type="radio" name="q4" value="4"> Very poor<br><br>
+
+        <label>How balanced is your diet?</label><br>
+        <input type="radio" name="q5" value="1"> Very balanced
+        <input type="radio" name="q5" value="2"> Somewhat balanced
+        <input type="radio" name="q5" value="3"> Poor
+        <input type="radio" name="q5" value="4"> Very poor<br><br>
+
+        <label>How often do you practice relaxation techniques (e.g., yoga, meditation)?</label><br>
+        <input type="radio" name="q6" value="1"> Daily
+        <input type="radio" name="q6" value="2"> A few times a week
+        <input type="radio" name="q6" value="3"> Rarely
+        <input type="radio" name="q6" value="4"> Never<br><br>
+
+        <label>How do you typically manage stress?</label><br>
+        <input type="radio" name="q7" value="1"> Exercise or mindfulness techniques
+        <input type="radio" name="q7" value="2"> Talking to friends/family
+        <input type="radio" name="q7" value="3"> Distracting with hobbies or media
+        <input type="radio" name="q7" value="4"> Unhealthy habits like overeating or smoking<br><br>
+
+        <label>How often do you feel overwhelmed by responsibilities?</label><br>
+        <input type="radio" name="q8" value="1"> Rarely
+        <input type="radio" name="q8" value="2"> Sometimes
+        <input type="radio" name="q8" value="3"> Often
+        <input type="radio" name="q8" value="4"> Always<br><br>
+
+        <input type="submit" value="Submit Test">
+    </form>
+</body>
+</html>

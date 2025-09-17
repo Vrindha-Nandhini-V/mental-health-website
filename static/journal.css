@@ -1,0 +1,102 @@
+/* General Reset */
+body {
+    background: url('/static/j1.jpg') no-repeat center center/cover;
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #7cf380;
+    color: rgb(222, 141, 141);
+    padding: 20px;
+    position: relative;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header .back-button {
+    position: absolute;
+    left: 10px;
+    top: 20px;
+    color: white;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+header .back-button:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.intro {
+    margin: 20px;
+}
+
+.intro h2 {
+    font-size: 2rem;
+    color: #000408;
+}
+
+.intro p {
+    font-size: 1rem;
+    color: #0a0000;
+}
+
+.journal-container {
+    background: white;
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 600px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: left;
+}
+
+.journal-container h3 {
+    color: #4caf50;
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    margin-bottom: 15px;
+    
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.mood-tracker {
+    margin-bottom: 15px;
+}
+
+.mood-tracker select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.journal-history {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#entries {
+    margin-top: 15px;
+    text-align: left;
+    color: #555;
+}

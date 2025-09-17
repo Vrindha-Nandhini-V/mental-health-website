@@ -1,0 +1,204 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f8f9fa, #e0f7fa);
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: linear-gradient(90deg, #0077b6, #00b4d8);
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+header a.back-button {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    font-size: 1rem;
+    color: white;
+    background: #023e8a;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+header a.back-button:hover {
+    background: #0077b6;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Main Section */
+main {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.intro h2 {
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #0077b6;
+    margin-bottom: 1rem;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.intro p {
+    font-size: 1.2rem;
+    color: #555;
+    max-width: 850px;
+    margin: 0 auto 2rem;
+    line-height: 1.8;
+}
+
+/* Pose Section */
+.poses {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+.pose-card {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    width: 80%;
+    max-width: 1000px;
+    transition: box-shadow 0.4s ease;
+}
+
+.pose-card:hover {
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Image Section */
+.pose-card img {
+    width: 40%;
+    height: 100%;
+    object-fit: cover;
+    border-right: 5px solid #00b4d8;
+}
+
+/* Content Section */
+.pose-content {
+    padding: 2rem;
+    text-align: center; /* Center the text inside the content */
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pose-content h3 {
+    font-size: 2rem;
+    color: #0077b6;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.1);
+    line-height: 1.3;
+}
+
+.pose-content p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+/* Benefits Section */
+.benefits {
+    padding: 1rem 0;
+    font-size: 1rem;
+    color: #444;
+    list-style: none;
+    border-top: 1px solid #00b4d8;
+}
+
+.benefits li {
+    margin: 0.5rem 0;
+    position: relative;
+    line-height: 1.6;
+    padding-left: 1.5rem;
+}
+
+.benefits li:before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #00b4d8;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: linear-gradient(90deg, #0077b6, #00b4d8);
+    color: white;
+    margin-top: 3rem;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .pose-card {
+        flex-direction: column;
+    }
+
+    .pose-card img {
+        width: 100%;
+        height: 200px;
+        border-right: none;
+        border-bottom: 5px solid #00b4d8;
+    }
+
+    .pose-content {
+        padding: 1rem;
+    }
+
+    .pose-content h3 {
+        font-size: 1.6rem;
+    }
+
+    .pose-content p {
+        font-size: 1rem;
+    }
+}
+ 

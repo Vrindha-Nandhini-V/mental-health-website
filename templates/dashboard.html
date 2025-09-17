@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Health Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Your Mental Health Heaven</h1>
+        <p>Find support, resources, and personalized guidance to enhance your well-being.</p>
+    </header>
+    
+    <div class="container">
+        <div class="words">
+            <h1>MENTAL<br>&nbsp; HEALTH</h1>
+        </div>
+        <div class="image">
+            <img src="{{ url_for('static', filename='main_pic.jpg') }}" alt="Calming scene related to mental wellness">
+        </div>
+    </div>
+
+    <div class="row">
+        
+        <div class="cards">
+            <a target="_blank" href="{{ url_for('diet') }}">
+                <img src="{{ url_for('static', filename='diet.png') }}" alt="Balanced Diet" >
+            </a>
+            <div class="desc">Balanced Diet</div>
+        </div>
+
+        <div class="cards">
+            <a target="_blank" href="{{ url_for('yoga') }}">
+                <img src="{{ url_for('static', filename='YOGA.jpg') }}" alt="Yoga" >
+            </a>
+            <div class="desc">YOGA</div>
+        </div>
+
+        <div class="cards">
+            <a target="_blank" href="{{ url_for('exercise') }}">
+                <img src="{{ url_for('static', filename='EXERCISE.jpg') }}" alt="Exercise">
+            </a>
+            <div class="desc">Exercise</div>
+        </div>
+        
+        <div class="cards">
+            <a target="_blank" href="{{ url_for('journaling') }}">
+                <img src="{{ url_for('static', filename='JOURNAL.jpg') }}" alt="Journaling">
+            </a>
+            <div class="desc">Journaling</div>
+        </div>
+    </div>
+
+    <div class="test-section">
+        <button onclick="window.location.href='/test'" class="test-button">Take Mental Health Test</button>
+    </div>
+
+    <footer>
+        <p>© 2024 Mental Health Support. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Display user's email -->
+    <div class="user-info">
+        <p>Welcome, {{ user[0] }}!</p>  <!-- Assuming 'user' contains the email -->
+    </div>
+</body>
+</html>
